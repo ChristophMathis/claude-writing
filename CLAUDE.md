@@ -126,7 +126,7 @@ Work in progress. Current projects being developed.
 
 ## Shared agent memory
 
-This directory is the agent workspace `writing-assistent` (`.agent-workspace`: workspace name and the Hermes profile bound to it, `default`; `hermes-here`, short `hh`, starts Hermes with that profile). Every agent working here shares one memory, in the infra vault at `/Users/mathis/dev/vaults/infra-vault/agent-memory/writing-assistent/`: `memories/` (one fact per file, index `MEMORY.md`), `tasks/` (one record per finished task), `skills/`. The rules and the file format are in `/Users/mathis/dev/vaults/infra-vault/agent-memory/agent-memory.md`; read them before the first write.
+This directory is the agent workspace `writing-assistent` (`.agent-workspace`: workspace name and the Hermes profile bound to it, `default`; `hermes-here`, short `hh`, starts Hermes with that profile). Every agent working here shares one memory, in the infra vault at `/Users/mathis/share/vaults/infra-vault/agent-memory/writing-assistent/`: `memories/` (one fact per file, index `MEMORY.md`), `tasks/` (one record per finished task), `skills/`. The rules and the file format are in `/Users/mathis/share/vaults/infra-vault/agent-memory/agent-memory.md`; read them before the first write.
 
 - **Claude Code** reads and writes `memories/` as its own auto memory (`autoMemoryDirectory` in `.claude/settings.json`).
 - **Any other agent** (Hermes): read `memories/MEMORY.md` before starting work, and a memory's file when its index line is relevant. Save a durable fact about this workspace there, not in your profile's own memory, which is for facts that hold in every directory.
